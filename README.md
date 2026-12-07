@@ -38,13 +38,15 @@ This project is a simple College Time Table webpage created using HTML. It displ
 
 - HTML
 
+
 ## Project Structure
 
+```text
 College-Time-Table/
-│
 ├── timetable.html
-│
 └── README.md
+```
+
 
 
 ## How to Run
