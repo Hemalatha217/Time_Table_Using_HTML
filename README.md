@@ -40,7 +40,6 @@ This project is a simple College Time Table webpage created using HTML. It displ
 
 ## Project Structure
 
-
 College-Time-Table/
 │
 ├── timetable.html
